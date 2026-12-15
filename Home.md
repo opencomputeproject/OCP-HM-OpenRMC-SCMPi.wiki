@@ -205,7 +205,7 @@ Shared areas are reviewed jointly by OpenRMC and SCMPi. Liaison with the OCP Sec
 | Q4 2026 | Inaugural call (December 3); OpenRMC presentation (December 8); agree meeting cadence and leadership; begin use case review |
 | OCP EMEA Summit, April 6–8, 2027, Hamburg | Charter progress and community use cases; specification outline and first profile drafts |
 | OCP APAC Summit, August 2027, Taipei | Draft profiles for community review; reference realization progress |
-| OCP Global Summit, October 4–7, 2027, San Francisco | Target SCMPi specification v1.0 and a co-validated reference realization demonstration |
+| OCP Global Summit, October 4–7, 2027, San Francisco | Target SCMPi specification v0.5 and a co-validated reference realization demonstration |
 
 ---
 
