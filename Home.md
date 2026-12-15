@@ -31,9 +31,8 @@ SCMPi was announced at the OCP Global Summit 2026 (October 13, 2026) and was est
 
 | Role | Name | Company |
 |---|---|---|
-| Workstream lead | *[Name]* | AMI |
-| Workstream co-lead | *[Name]* | Lattice Semiconductor |
-| Operator co-lead | *To be nominated* | — |
+| Workstream lead | Chitrak Gupta | AMI |
+
 
 Workstream leads report to the OpenRMC Subproject leads. Leadership is nominated by SCMPi contributors and confirmed through the OpenRMC process.
 
@@ -264,15 +263,6 @@ Shared areas are reviewed jointly by OpenRMC and SCMPi. Liaison with the OCP Sec
 
 ---
 
-## Founding Companies
-
-SCMPi launched with the following founding companies, each bringing expertise across silicon, firmware, manufacturing and operations:
-
-AMD · AMI · Arm · ASPEED · Intel · Jabil · Lattice Semiconductor · Microsoft · NXP
-
-Companies that join the workstream are listed here once they have confirmed their participation.
-
----
 
 ## Meeting Recordings
 
