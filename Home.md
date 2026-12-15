@@ -22,7 +22,6 @@ SCMPi was announced at the OCP Global Summit 2026 (October 13, 2026) and was est
 - [Roadmap](#roadmap)
 - [Documents](#documents)
 - [Presentations and Other Documents](#presentations-and-other-documents)
-- [Founding Companies](#founding-companies)
 - [Meeting Recordings](#meeting-recordings)
 
 ---
