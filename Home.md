@@ -1,6 +1,6 @@
 # Welcome to the SCMPi Workstream
 
-**SCMPi (Secure Control Management Plane)** is an open workstream of the [OCP OpenRMC Subproject](https://github.com/opencomputeproject/OCP-HM-OpenRMC-DM/wiki), under the OCP Hardware Management Project.
+**SCMPi (Secure Control and Management Plane Initiatives)** is an open workstream of the [OCP OpenRMC Subproject](https://github.com/opencomputeproject/OCP-HM-OpenRMC-DM/wiki), under the OCP Hardware Management Project.
 
 SCMPi defines an open, vendor-neutral, trust-anchored control plane for AI and high-density data center infrastructure. Where OpenRMC defines how a rack is **managed** (monitoring, telemetry, Redfish APIs, operational policy and scaling from rack to POD), SCMPi defines how a rack is **coordinated with trust**: given verified device state, which authority may act, how actions compose across control domains, and how every outcome is proven.
 
