@@ -11,7 +11,6 @@
   - [Roadmap](Home#roadmap)
   - [Documents](Home#documents)
   - [Presentations](Home#presentations-and-other-documents)
-  - [Founding Companies](Home#founding-companies)
   - [Meeting Recordings](Home#meeting-recordings)
 
 ### Links
