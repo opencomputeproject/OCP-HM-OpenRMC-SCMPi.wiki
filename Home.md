@@ -32,7 +32,6 @@ SCMPi was announced at the OCP Global Summit 2026 (October 13, 2026) and was est
 |---|---|---|
 | Workstream lead | Chitrak Gupta | AMI |
 
-
 Workstream leads report to the OpenRMC Subproject leads. Leadership is nominated by SCMPi contributors and confirmed through the OpenRMC process.
 
 ---
@@ -58,7 +57,8 @@ SCMPi is open to all OCP participants, including cloud and enterprise operators,
 | Item | Details |
 |---|---|
 | Inaugural call | December 3, 2026 |
-| Regular cadence | *To be confirmed by the workstream; will be published here and on the mailing list once meetings are regularized* |
+| Regular cadence | Monthly, on the third Thursday of each month, 11:00 am to 12:00 pm US Eastern Time, on Zoom. Invitations with dial-in details are sent through the SCMPi mailing list. |
+| Next meetings | December 17, 2026 · January 28, 2027 (rescheduled) · February 18, 2027 · March 18, 2027 |
 | Calendar and dial-in | [SCMPi workstream page calendar](https://www.opencompute.org/projects/hardware-management/openrmc/secure-control-management-plane/) (synchronized from the groups.io calendar) |
 | Agenda and minutes | *[Link to shared agenda and minutes document]* |
 
@@ -267,4 +267,4 @@ Shared areas are reviewed jointly by OpenRMC and SCMPi. Liaison with the OCP Sec
 
 | Date | Recording | Agenda / documents |
 |---|---|---|
-| December 3, 2026 | *[Recording]* | Inaugural call: welcome, purpose and scope, charter walkthrough, next steps |
+| December 3, 2026 | [Recording](https://opencompute-org.zoom.us/rec/share/SQacqW-jGyN4R3AZ9S7TTKeMx6Sfc5BfMQxRxG7ARW3gifwDmiUcI8n23gNoqr3y.Cz1TtCZfPPJeiQ35) | Inaugural call: welcome, purpose and scope, charter walkthrough, next steps |
