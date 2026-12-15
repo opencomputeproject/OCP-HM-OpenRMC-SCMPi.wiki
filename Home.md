@@ -219,7 +219,7 @@ Shared areas are reviewed jointly by OpenRMC and SCMPi. Liaison with the OCP Sec
 
 | Document | Description | Status |
 |---|---|---|
-| [SCMPi Charter v0.1](https://github.com/opencomputeproject/OCP-HM-OpenRMC-SCMPi) | Scope, use cases, boundary with OpenRMC and governance | Accepted by OpenRMC leadership, November 2026 |
+| [SCMPi Charter v0.1](https://docs.google.com/presentation/d/1FRWzc0-c1laUwIUEynhl4TSiAJDAEyr0/) | Scope, use cases, boundary with OpenRMC and governance | Accepted by OpenRMC leadership, November 2026 |
 | Use case descriptions | Detailed write-ups for use cases 1–10 | *Planned* |
 | Facility-interface controller profile | Tiers and requirements for use case 5 | *Planned* |
 | Pooled resource eligibility criteria | Requirements for use case 8 | *Planned* |
